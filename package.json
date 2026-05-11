@@ -1,0 +1,73 @@
+{
+  "name": "mogul-mvp-be-admin",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon ./src/api/bin/www.js",
+    "start": "node --experimental-json-modules ./src/api/bin/www.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.370.0",
+    "@joi/date": "^2.1.0",
+    "@sendgrid/client": "^7.7.0",
+    "api": "^4.2.0",
+    "app-root-path": "^3.0.0",
+    "aws-sdk": "^2.1215.0",
+    "axios": "^0.26.0",
+    "bcrypt": "^5.0.1",
+    "cookie-parser": "~1.4.4",
+    "cors": "^2.8.5",
+    "debug": "~2.6.9",
+    "device-detector-js": "^3.0.2",
+    "dotenv": "^16.0.0",
+    "ethereumjs-abi": "^0.6.8",
+    "ethereumjs-util": "^7.1.5",
+    "express": "~4.16.1",
+    "geoip-lite": "^1.4.4",
+    "http-errors": "~1.6.3",
+    "jade": "~1.11.0",
+    "joi": "^17.6.0",
+    "joi-password": "^3.0.1",
+    "jsonwebtoken": "^8.5.1",
+    "lodash": "^4.17.21",
+    "module-alias": "^2.2.2",
+    "moment": "^2.29.1",
+    "moment-timezone": "^0.5.43",
+    "mongoose": "^6.2.2",
+    "morgan": "~1.9.1",
+    "multer": "^1.4.5-lts.1",
+    "multer-s3-transform": "^2.10.3",
+    "node-cron": "^3.0.2",
+    "nodemon": "^2.0.15",
+    "path": "^0.12.7",
+    "process": "^0.11.10",
+    "sharp": "^0.33.3",
+    "sns-validator": "^0.3.4",
+    "uuid": "^8.3.2",
+    "validator": "^13.7.0",
+    "web3": "^1.8.0",
+    "winston": "^3.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.9.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-prettier": "^8.3.0",
+    "eslint-plugin-import": "^2.25.4",
+    "prettier": "2.5.1"
+  },
+  "main": "hardhat.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SoluLab/mogul-mvp-be-admin"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/SoluLab/mogul-mvp-be-admin/issues"
+  },
+  "homepage": "https://github.com/SoluLab/mogul-mvp-be-admin#readme",
+  "description": ""
+}

@@ -1,0 +1,31 @@
+const message = {
+  SOMETHING_WENT_WRONG: 'Something went wrong. Please try again !',
+  TOKEN_NOT_PROVIDED: 'Token Required',
+  UNAUTHORIZED_TOKEN: 'Unauthorized token',
+  UNAUTHORIZED_ACCESS: 'Unauthorized Access !',
+  PROPERTY_LIST: 'Property List',
+  PROPOSAL_CREATE_SUCCESS: 'Proposal created successfully',
+  PROPOSAL_UPDATE_SUCCESS: 'Proposal updated successfully',
+  TRANSACTION_NOT_FOUND: 'No transaction found',
+  TRANSACTION_CREATE_SUCCESS: 'Transaction created successfully',
+  TRANSACTION_UPDATE_SUCCESS: 'Transaction updated successfully',
+  TRANSACTION_LIST: 'Transaction list fetched successfully',
+  PROPOSAL_NOT_FOUND: 'No Proposal found !',
+  PROPOSAL_DETAILS: 'Proposal details',
+  VOTED_ALREADY_CASTED: 'Your vote is already casted',
+  NOT_ELIGIBLE_FOR_VOTING: 'Not eligible for voting',
+  VOTED: 'Thank you for casting your vote',
+  FILE_UPLOAD_SUCCESS: 'File uploaded successfully',
+  FILE_DELETE_SUCCESS: 'File(s) deleted successfully',
+  VOTING_ENDED: 'Voting period ended',
+  PROPERTY_NOT_FOUND: 'Property not found.',
+  PROPOSAL_DATA: 'Proposal Data',
+  PROPOSAL_REJECTED: 'Proposal is rejected. Not available for voting',
+  PROPOSAL_PENDING:
+    'Proposal is in pending state for approval. Not available for voting',
+  INSUFFICIENT_RESERVE_BALANCE: 'Insufficient Reserve Balance',
+  PROPOSAL_NOT_STARTED: 'Proposal not started',
+  PROPOSAL_NOT_AVAILABLE_FOR_UPDATE: 'Proposal not available for update',
+};
+
+export default message;
